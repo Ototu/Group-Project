@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Readmission Form</title>
+    <link rel="stylesheet" href="admission.css">
+</head>
+
+<body>
+ <h3>APPLICATION FOR READMISSION FORM</h3>
+<!-- TOP NAV HEADER -->
+<header class="header">
+   <a href="dashboard.html" class="logo">
+      <img src="images/utech-logo-removebg-preview-removebg-preview.png">
+   </a>
+
+   <nav class="navbar">
+        <a href="dashboard.html">Home</a>
+        <a href="">About</a>
+        <a href="">Forms</a>
+   </nav>
+</header>
+<br>
+<br>
+
+ <form>
+<div class="form-container">
+
+    <!-- HEADER -->
+    <div class="form-header">
+        <img src="images/utech-logo-removebg-preview-removebg-preview.png">
+
+        <div class="header-text">
+            <h1>UNIVERSITY OF TECHNOLOGY, JAMAICA</h1>
+            <div class="sub">APPLICATION FOR READMISSION FORM</div>
+            <div class="sub">Academic Year ________ / ________</div>
+        </div>
+    </div>
+
+    <!-- INSTRUCTIONS -->
+    <div class="instructions" style="margin-top:20px;">
+        <b>INSTRUCTIONS</b>
+        <ol>
+            <li>Complete Form in <b>BLOCK CAPITALS, LEGIBLY AND ACCURATELY</b>. 
+                Forms not properly completed will not be processed.</li>
+            <li>Return completed Form to the Office of the Registrar (Admissions), 
+                University of Technology, Jamaica, 237 Old Hope Road, Kingston 6.</li>
+            <li>A non-refundable application fee of J$350 must be paid at the 
+                Accounts Dept. before collection of application forms.</li>
+        </ol>
+    </div>
+
+    <!-- GREEN BOX TITLE -->
+    <div class="official-title">FOR OFFICIAL USE ONLY – ADMISSIONS OFFICE</div>
+
+    <!-- GREEN BOX -->
+    <div class="green-box">
+
+        <!-- Row 1 -->
+        <div class="green-row">
+            <div class="field">
+                <label>APPLICATION REF. NO.</label>
+                <input type="number" name="application_ref">
+            </div>
+
+            <div class="field">
+                <label>PROGRAMME CODE</label>
+                <input type="text" name="programme_code">
+            </div>
+        </div>
+
+        <!-- Row 2 -->
+        <div class="green-row">
+            <div class="field">
+                <label>RECEIPT NO.</label>
+                <input type="text" name="receipt_no">
+            </div>
+
+            <div class="field">
+                <label>DATE RECEIVED</label>
+                <input type="date" name="date_received">
+            </div>
+        </div>
+
+        <!-- Row 3 -->
+        <div class="green-row">
+            <div class="field">
+                <label>INITIALS</label>
+                <input type="text" name="initials">
+            </div>
+
+            <div class="field">
+                <label>RESPONSE SENT</label>
+                <div class="response-box">
+                    YES <input type="checkbox" name="response_yes">
+                    NO <input type="checkbox" name="response_no">
+                </div>
+            </div>
+        </div>
+
+    </div>
+   <!-- SECTION 1 -->
+<div class="section-title">SECTION 1: COURSE OF STUDY</div>
+
+<!-- 1. FACULTY -->
+<div class="section-row">
+    <div class="number">1.</div>
+    <div><b>FACULTY</b></div>
+</div>
+
+<div class="faculty-options">
+
+    <div class="option">
+        BUILT ENVIRONMENT 
+        <input type="checkbox">
+    </div>
+
+    <div class="option">
+        BUSINESS AND MANAGEMENT 
+        <input type="checkbox">
+    </div>
+
+    <div class="option">
+        EDUCATION AND LIBERAL STUDIES 
+        <input type="checkbox">
+    </div>
+
+    <div class="option">
+        ENGINEERING AND COMPUTING 
+        <input type="checkbox">
+    </div>
+
+    <div class="option">
+        HEALTH AND APPLIED SCIENCE 
+        <input type="checkbox">
+    </div>
+
+</div>
+
+<br>
+
+<div class="section-row">
+    <div class="number">2.</div>
+    <div>ID NUMBER:</div>
+    <input class="underline-input small" type="text">
+
+    <div style="margin-left: 40px;">3. START DATE</div>
+    <input class="underline-input small" type="text">
+
+    <div style="margin-left: 40px;">4. END DATE</div>
+    <input class="underline-input small" type="text">
+</div>
+
+<!-- 5. 6. Course + Major -->
+<div class="section-row">
+    <div class="number">5.</div>
+    <div>COURSE OF STUDY:</div>
+    <input class="underline-input wide" type="text">
+
+    <div style="margin-left: 40px;">6. MAJOR (if any)</div>
+    <input class="underline-input wide" type="text">
+</div>
+
+<!-- 7. Program Levels -->
+<div class="section-row">
+    <div class="number">7.</div>
+    <div>MASTER</div>
+    <input type="checkbox">
+
+    <div style="margin-left: 25px;">BACHELOR</div>
+    <input type="checkbox">
+
+    <div style="margin-left: 25px;">DIPLOMA</div>
+    <input type="checkbox">
+
+    <div style="margin-left: 25px;">ASSOCIATE DEGREE</div>
+    <input type="checkbox">
+
+    <div style="margin-left: 25px;">CERTIFICATE</div>
+    <input type="checkbox">
+</div>
+
+<!-- 8. Mode -->
+<div class="section-row">
+    <div class="number">8.</div>
+    <div><b>MODE OF ATTENDANCE:</b></div>
+
+    <div class="mode-row" style="margin-left: 20px;">
+        <div class="mode">Full-Time <input type="checkbox"></div>
+        <div class="mode">Part-time <input type="checkbox"></div>
+        <div class="mode">Modular <input type="checkbox"></div>
+        <div class="mode">Summer <input type="checkbox"></div>
+    </div>
+</div>
+
+<!-- SECTION 2 -->
+<div class="section-title">SECTION 2: PERSONAL DETAILS</div>
+
+<table class="section-table">
+
+    <tr>
+        <td class="num">9.</td>
+        <td>SURNAME:</td>
+        <td colspan="3"><input type="text" class="line" placeholder="Brown" ></td>
+    </tr>
+
+    <tr>
+        <td class="num">10.</td>
+        <td>FIRST NAME:</td>
+        <td><input type="text" class="line" placeholder="Jhon"></td>
+        <td class="num">11.</td>
+        <td>MAIDEN NAME: <input class="line" type="text" placeholder="Brown"></td>
+    </tr>
+
+    <tr>
+        <td class="num">12.</td>
+        <td>MIDDLE NAME(S):</td>
+        <td colspan="3"><input class="line" type="text" placeholder="Devon"></td>
+    </tr>
+
+    <tr>
+        <td class="num">13.</td>
+        <td>GENDER:</td>
+        <td>
+            M <input type="checkbox">
+            &nbsp;&nbsp;F <input type="checkbox">
+        </td>
+        <td class="num">14.</td>
+        <td>DATE OF BIRTH: <input class="line small" type="date"></td>
+    </tr>
+
+    <tr>
+        <td class="num">15.</td>
+        <td>NATIONALITY:</td>
+        <td colspan="3"><input class="line" type="text" placeholder="Jamaica"></td>
+    </tr>
+
+    <tr>
+        <td class="num">16.</td>
+        <td>TELEPHONE:</td>
+        <td><input type="tel" class="line small"> (H)</td>
+        <td><input type="tel" class="line small"> (W)</td>
+        <td><input type="tel"class="line small"> (C)</td>
+    </tr>
+    <tr>
+        <td class="num">17.</td>
+        <td>PERMANENT ADDRESS: NUMBER & STREET</td>
+        <td colspan="3"><input type="text" class="line"></td>
+    </tr>
+
+    <!-- 18. City/Town/Parish -->
+    <tr>
+        <td class="num">18.</td>
+        <td>CITY/TOWN OR PARISH</td>
+        <td colspan="3"><input class="line" type="text" placeholder="Kingston"></td>
+    </tr>
+
+    <!-- 19. Country + 20. Email -->
+    <tr>
+        <td class="num">19.</td>
+        <td>COUNTRY</td>
+        <td><input class="line" type="text"></td>
+
+        <td class="num">20.</td>
+        <td>EMAIL:<input class="line" type="email"></td>
+        
+    </tr>
+     <!-- 21 Mailing Address -->
+    <tr>
+        <td class="num">21.</td>
+        <td>MAILING ADDRESS: NUMBER & STREET</td>
+        <td colspan="3"><input class="line" type="text"></td>
+    </tr>
+
+    <!-- 22 Mailing City -->
+    <tr>
+        <td class="num">22.</td>
+        <td>CITY/TOWN OR PARISH</td>
+        <td colspan="3"><input class="line" type="text"></td>
+    </tr>
+
+    <!-- 23 Country + 24 Email -->
+    <tr>
+        <td class="num">23.</td>
+        <td>COUNTRY</td>
+        <td><input class="line" type="text"></td>
+
+        <td class="num">24.</td>
+        <td>EMAIL<input class="line" type="email"></td>
+    </tr>
+
+    <!-- 25 Contact Person -->
+    <tr>
+        <td class="num">25.</td>
+        <td>NAME OF CONTACT PERSON</td>
+        <td colspan="3"><input class="line" type="text"></td>
+    </tr>
+
+    <!-- 26 Relationship -->
+    <tr>
+        <td class="num">26.</td>
+        <td>RELATIONSHIP</td>
+        <td colspan="3"><input class="line" type="text"></td>
+    </tr>
+
+    <!-- 27 Telephone -->
+    <tr>
+        <td class="num">27.</td>
+        <td>TELEPHONE:</td>
+
+        <td><input class="line small" type="tel"> (H)</td>
+        <td><input class="line small" type="tel"> (W)</td>
+        <td><input class="line small" type="tel"> (C)</td>
+    </tr>
+
+<tr style="height: 30px;">
+    <td class="num" style="vertical-align: top;">29.</td>
+    <td colspan="4">
+
+        <p style="margin:0;">
+            Under what circumstance did you take a leave/take a break from the University?  
+            Circle letter as necessary.
+        </p>
+
+        <div class="box">
+
+            <div class="options-row">
+                <span><strong>A)LEAVE OF ABSENCE</strong> </span>
+                <span><strong>B) DISCONTINUED STATUS</strong></span>
+                <span><strong>C) WITHDREW WITHOUT PERMISSION</strong></span>
+            </div>
+
+            <div class="options-row">
+                <span><strong>D) EXPIRED STATUS</strong></span>
+                <span><strong>E) DISCIPLINARY REASONS</strong></span>
+                <span><strong>F) OTHER</strong></span>
+            </div>
+
+            <div class="info-text">
+                Please provide additional information that could be useful in processing your application.
+            </div>
+
+             
+            <textarea class="comment-box" placeholder=""></textarea>
+
+        </div>
+    </td>
+</tr>
+<tr>
+    <td colspan="5">
+
+        <div class="signature-row">
+
+            <div class="sig-box">
+                <div class="sig-line"></div>
+                <div class="sig-label">Applicant’s Signature</div>
+            </div>
+
+            <div class="date-box">
+                <div class="sig-line"></div>
+                <div class="sig-label">Date</div>
+            </div>
+
+        </div>
+
+    </td>
+</tr>
+
+
+</table>
+
+
+</form>
+
+</body>
+</html>
